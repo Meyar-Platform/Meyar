@@ -1,4 +1,4 @@
-const CACHE = 'ifrs-guide-v51';
+const CACHE = 'ifrs-guide-v53';
 
 const ASSETS = [
   './',
