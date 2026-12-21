@@ -1,0 +1,14 @@
+[
+ {
+  "id": "business-environment",
+  "title": "بيئة الأعمال",
+  "status": "active",
+  "href": "business-environment.html",
+  "gate": false,
+  "counters": {
+   "parts": 3,
+   "chapters": 31,
+   "questions": 624
+  }
+ }
+]
